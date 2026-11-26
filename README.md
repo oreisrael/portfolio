@@ -17,7 +17,9 @@ index.html               the page
 css/style.css            all styles
 js/site.js               footer year + scroll reveal
 cv-orevictor-israel.pdf  CV for the download button
-favicon.png
+favicon.svg              main favicon ("OI" on yellow)
+favicon.png              32px fallback
+apple-touch-icon.png     180px home-screen icon
 ```
 
 ## Run locally
